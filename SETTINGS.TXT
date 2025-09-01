@@ -1,0 +1,4 @@
+slider1init 50;
+startyear 2007;
+startmonth 04;
+startday 26;
